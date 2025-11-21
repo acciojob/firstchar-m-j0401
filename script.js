@@ -6,18 +6,12 @@ function firstChar(text) {
 		{
 			if(t!=' ')
 			{
-				ans=t;
+				ans+=t;
 				break;
 			}
-			else
-			{
-				cnt++;
-			}
+			
 		}
-	if(cnt===text.length)
-	{
-		ans=' ';
-	}
+	
 	console.log(ans);
 }
 
